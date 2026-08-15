@@ -11,6 +11,7 @@ user-friendly.
 | --- | --- | --- |
 | ⬇️ **[N13 Download Manager](https://github.com/SOHYAB-N13/n13-download)** | Multi-threaded download manager. Resume, batch downloads, scheduler, clipboard monitor, SQLite task store and Chrome extension integration. | [Repo](https://github.com/SOHYAB-N13/n13-download) · [Site](https://sohyab-n13.github.io/n13-download/) |
 | 🎬 **[Live Video Player](https://github.com/SOHYAB-N13/video-live-player)** | Stream online video from direct HTTP/HTTPS links with a modern dark UI. Parallel downloads, RAM cache, HTML5 + VLC playback. | [Repo](https://github.com/SOHYAB-N13/video-live-player) · [Site](https://sohyab-n13.github.io/video-live-player/) |
+| 🛜 **[N13 Bluetooth Manager](https://github.com/SOHYAB-N13/n13-bluetooth)** | Tray-first Bluetooth manager for Windows. Scan, pair, connect and toggle Bluetooth from the system tray using real WinRT APIs. | [Repo](https://github.com/SOHYAB-N13/n13-bluetooth) · [Site](https://sohyab-n13.github.io/n13-bluetooth/) |
 
 ### 🛠️ Tech Stack
 
@@ -20,6 +21,7 @@ user-friendly.
 ![Requests](https://img.shields.io/badge/Requests-20232a?style=flat-square)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![VLC](https://img.shields.io/badge/VLC-FF8800?style=flat-square)
+![WinRT](https://img.shields.io/badge/WinRT-0b7af0?style=flat-square&logo=bluetooth&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ### 📊 GitHub Stats
