@@ -1,75 +1,77 @@
+```markdown
 <div align="center">
 
-<img src="https://github.com/SOHAYB-N13.png" width="92" alt="SOHAYB N13" />
+<img src="https://github.com/SOHAYB-N13.png" width="100" alt="SOHAYB N13" />
 
 # SOHAYB N13
 
-**I build focused Windows desktop software with Python —
-reliable under the hood, quiet on screen.**
+**Developer | Python · PowerShell · Kotlin**
+
+Building practical software for Windows and Android.
+
+[Projects](#-projects) · [GitHub](https://github.com/SOHAYB-N13?tab=repositories)
 
 </div>
 
-I care about the parts of desktop software that are easy to notice only when they are wrong:
-resumable transfers, progress that reflects reality, native Windows integration, and interfaces
-that explain what the application is actually doing.
-
-Right now I am building two tools: a download manager that treats a queue like a queue, and a
-video player that treats playback as an engineering problem rather than a web page.
-
 ---
 
-## Selected work
-
-<img align="left" width="56" src="https://raw.githubusercontent.com/SOHAYB-N13/n13-download/main/assets/icons/icon-256.png" alt="N13 Download Manager icon" />
+## 🚀 Projects
 
 ### [N13 Download Manager](https://github.com/SOHAYB-N13/n13-download)
 
-A multi-threaded download manager for **Windows and Android** — real queue control, resume,
-schedules, batch downloads, checksum verification, download groups, a tray icon and Chrome
-integration.
+<img align="left" width="56" src="https://raw.githubusercontent.com/SOHAYB-N13/n13-download/main/assets/icons/icon-256.png" alt="N13 Download Manager" />
+
+A powerful download manager for Windows and Android with multi-threaded downloads, resume, scheduling, batch downloads and Chrome integration.
 
 **Windows** · **Android** · Python · Kotlin · SQLite
 
-[Windows installer](https://github.com/SOHAYB-N13/n13-download/releases/latest/download/N13-Download-Manager-Setup.exe) · [Android APK](https://github.com/SOHAYB-N13/n13-download/releases/download/android-v1.1.5/N13-Download-Manager-Android-v1.1.5-release.apk) · [Repository](https://github.com/SOHAYB-N13/n13-download) · [Release notes](https://github.com/SOHAYB-N13/n13-download/releases)
+[Windows Installer](https://github.com/SOHAYB-N13/n13-download/releases/latest) · [Android APK](https://github.com/SOHAYB-N13/n13-download/releases) · [Repository](https://github.com/SOHAYB-N13/n13-download)
 
 <br clear="left" />
-
-<img align="left" width="56" src="https://raw.githubusercontent.com/SOHAYB-N13/video-live-player/main/resources/logo.svg" alt="LiveStreamer logo" />
 
 ### [LiveStreamer](https://github.com/SOHAYB-N13/video-live-player)
 
-A native Windows player for **live streams, direct video links and local media**. Built on
-PySide6 with libVLC embedded in-process, plus subtitles, resume playback and eight interface
-languages.
+<img align="left" width="56" src="https://raw.githubusercontent.com/SOHAYB-N13/video-live-player/main/resources/logo.svg" alt="LiveStreamer" />
 
-**Windows** · PySide6 · libVLC · SQLite
+A native Windows media player for live streams, direct video links and local files, powered by libVLC.
 
-[Windows installer](https://github.com/SOHAYB-N13/video-live-player/releases/latest/download/LiveStreamer-Setup.exe) · [Repository](https://github.com/SOHAYB-N13/video-live-player) · [Release notes](https://github.com/SOHAYB-N13/video-live-player/releases)
+**Windows** · Python · PySide6 · libVLC
+
+[Download](https://github.com/SOHAYB-N13/video-live-player/releases/latest) · [Repository](https://github.com/SOHAYB-N13/video-live-player)
 
 <br clear="left" />
 
+### [N13 PowerShell Profile](https://github.com/SOHAYB-N13/PowerShell)
+
+A feature-rich PowerShell profile that makes the Windows terminal easier, faster and more productive.
+
+- Smart navigation and file management
+- System utilities and maintenance tools
+- Application management and backups
+- Simple one-command installation
+
+**Windows 10 & 11** · PowerShell 7
+
+**Install:**
+
+\`\`\`powershell
+irm https://raw.githubusercontent.com/SOHAYB-N13/PowerShell/main/install.ps1 | iex
+\`\`\`
+
+[Repository](https://github.com/SOHAYB-N13/PowerShell) · [Latest Release](https://github.com/SOHAYB-N13/PowerShell/releases/latest)
+
 ---
 
-## How I work
+## 🛠 Tech Stack
 
-- **Finish the state machine.** Pause, resume, retry and recovery should survive a restart —
-  not just look correct until the window closes.
-- **Make the interface honest.** Real progress, real errors, real connection status. If
-  something is unknown, say so.
-- **Use the platform properly.** Native windows, tray integration, protocol handlers and
-  embedded media engines are part of the product, not decoration.
-
-## Tools I reach for
-
-`Python` · `PySide6` · `pywebview` · `libVLC` · `SQLite` · `JavaScript` · `Kotlin` ·
-`Jetpack Compose` · `Win32 / WinRT` · `Inno Setup`
+`Python` · `PowerShell` · `Kotlin` · `JavaScript` · `PySide6` · `SQLite` · `Git`
 
 ---
 
 <div align="center">
 
-**[All repositories](https://github.com/SOHAYB-N13?tab=repositories)** · **[N13 releases](https://github.com/SOHAYB-N13/n13-download/releases)** · **[LiveStreamer releases](https://github.com/SOHAYB-N13/video-live-player/releases)**
-
-<sub>Thanks for stopping by. The source is open — start with a release, or read how it works.</sub>
+**Open-source software. Built for everyday use.**
 
 </div>
+```
+
