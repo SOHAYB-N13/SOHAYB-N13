@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 <img src="https://github.com/SOHAYB-N13.png" width="100" alt="SOHAYB N13" />
@@ -73,5 +72,4 @@ irm https://raw.githubusercontent.com/SOHAYB-N13/PowerShell/main/install.ps1 | i
 **Open-source software. Built for everyday use.**
 
 </div>
-```
 
